@@ -1,0 +1,11 @@
+---
+id: GIRA-257
+type: task
+title: Écran Recherche (champ, sections, surlignage des correspondances)
+status: todo
+parent: GIRA-253
+created: '2026-12-06T20:48:35+00:00'
+updated: '2026-12-06T20:48:35+00:00'
+---
+
+# Écran Recherche (champ, sections, surlignage des correspondances)
