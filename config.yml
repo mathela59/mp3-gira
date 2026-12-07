@@ -31,3 +31,5 @@ jira:
     Done: done
     Blocked: blocked
   user_map: {}
+github:
+  repo: mathela59/lecteurMp3
